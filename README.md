@@ -6,17 +6,17 @@
 
  **ChatGPT AI를 활용하여 개발했습니다.**
 
-**[DAILY PLAY 2.8.0 정식 릴리스](https://github.com/ERAE808/DAILY-PLAY/releases/tag/v2.8.0)** · **[ZIP 다운로드](https://github.com/ERAE808/DAILY-PLAY/releases/download/v2.8.0/DAILY-PLAY-2.8.0.zip)** · [SHA-256 파일](https://github.com/ERAE808/DAILY-PLAY/releases/download/v2.8.0/DAILY-PLAY-2.8.0.zip.sha256)
+**[DAILY PLAY 2.8.1 정식 릴리스](https://github.com/ERAE808/DAILY-PLAY/releases/tag/v2.8.1)** · **[ZIP 다운로드](https://github.com/ERAE808/DAILY-PLAY/releases/download/v2.8.1/DAILY-PLAY-2.8.1.zip)** · [SHA-256 파일](https://github.com/ERAE808/DAILY-PLAY/releases/download/v2.8.1/DAILY-PLAY-2.8.1.zip.sha256)
 
-[문서 목차](docs/README.md) · [사용 안내](docs/USAGE.md) · [개인정보·통신 안내](docs/PRIVACY.md) · [1.0~2.8.0 변경 이력](docs/CHANGELOG.md) · [기술·공개 범위 안내](docs/TRANSPARENCY.md)
+[문서 목차](docs/README.md) · [사용 안내](docs/USAGE.md) · [개인정보·통신 안내](docs/PRIVACY.md) · [1.0~2.8.1 변경 이력](docs/CHANGELOG.md) · [기술·공개 범위 안내](docs/TRANSPARENCY.md)
 
 ## 다운로드
 
-Releases의 **Assets**에서 `DAILY-PLAY-2.8.0.zip`을 내려받고 SHA-256을 확인하세요. ZIP 크기는 80,795,311바이트이며 SHA-256은 `A1682B842583C8E81233E76C91EA8A1D9464464DE904A5EC179811F665CBEB86`입니다.
+Releases의 **Assets**에서 `DAILY-PLAY-2.8.1.zip`을 내려받고 SHA-256을 확인하세요. ZIP 크기는 80,900,560바이트이며 SHA-256은 `57DE2F05830E1B59D9C1E14CFD0F1052F31D3DB2C31217F4DA3E1AC0C012FE5B`입니다.
 
 ZIP 전체를 쓰기 가능한 로컬 폴더에 풀고 `DailyPlay-Folder.exe`를 실행하세요. `app`과 `runtime` 폴더는 실행 파일 옆에 함께 둡니다. 기록은 `%LOCALAPPDATA%\DailyPlay.Folder.State`에 저장됩니다. 이전 폴더판을 사용 중이라면 앱을 완전히 종료하고 기록을 백업한 뒤 같은 Windows 계정에서 새 폴더판을 실행하세요. [버전별 기록 이관](docs/USAGE.md#버전별-기록-이관)
 
-GitHub가 자동으로 제공하는 `Source code (zip/tar.gz)`에는 이 저장소의 문서가 들어 있습니다. 앱은 **Assets**의 `DAILY-PLAY-2.8.0.zip`으로 실행하세요.
+GitHub가 자동으로 제공하는 `Source code (zip/tar.gz)`에는 이 저장소의 문서가 들어 있습니다. 앱은 **Assets**의 `DAILY-PLAY-2.8.1.zip`으로 실행하세요.
 
 ## 주요 기능
 
@@ -27,9 +27,9 @@ GitHub가 자동으로 제공하는 `Source code (zip/tar.gz)`에는 이 저장�
 | 달력 | 일정과 마감 확인 |
 | 온라인 갱신 | 공개 일정·공지 조회 및 출처 확인 |
 | 화면인식 | 동의 후 지원 게임 화면의 진행도 판독 |
-| 설정 | 표시·테마·자동실행·갱신·화면인식 설정 |
+| 설정 | 표시·공통 및 게임별 색상·자동실행·갱신·화면인식 설정 |
 
-대상 게임은 명조, 명일방주: 엔드필드, 젠레스 존 제로, 소녀전선2: 망명, 트릭컬 리바이브, 붕괴: 스타레일, 원신입니다. 정식 화면인식은 젠레스 존 제로, 소녀전선2: 망명, 명일방주: 엔드필드, 명조: 워더링 웨이브의 지원 화면과 항목에 적용됩니다. 화면인식은 동의 후 켤 수 있으며 기본값은 OFF입니다. 스타레일과 원신은 체크리스트와 일정 갱신을 지원합니다.
+대상 게임은 명조, 명일방주: 엔드필드, 젠레스 존 제로, 소녀전선2: 망명, 트릭컬 리바이브, 붕괴: 스타레일, 원신, 블루 아카이브, 아주르 프로밀리아입니다. 정식 화면인식은 젠레스 존 제로, 소녀전선2: 망명, 명일방주: 엔드필드, 명조: 워더링 웨이브의 지원 화면과 항목에 적용됩니다. 화면인식은 동의 후 켤 수 있으며 기본값은 OFF입니다. 블루 아카이브와 아주르 프로밀리아는 한국 서버 체크리스트와 공식 일정 갱신을 지원합니다.
 
 화면인식은 각 게임의 공식 클라이언트에서 지원되는 화면에 적용됩니다.
 
@@ -51,7 +51,6 @@ Velopack은 과거 설치형 패키지의 제작과 설치 초기화·상태 확
 
 - Velopack을 이용한 앱 내 자체 업데이트 추가
 - 화면인식 사용 가능한 4개 게임의 화면인식 지원 항목 확대
-- 블루아카이브 자동 일정갱신 추가.
 - 보안 서명 적용 또는 Microsoft Store를 통한 배포 방식 강화 준비
 
 ## 투명성과 공개 범위

@@ -1,6 +1,6 @@
-# DAILY PLAY 2.8.0 안내
+# DAILY PLAY 2.8.1 안내
 
-**[2.8.0 정식 릴리스](https://github.com/ERAE808/DAILY-PLAY/releases/tag/v2.8.0)** · **[Windows x64 ZIP 다운로드](https://github.com/ERAE808/DAILY-PLAY/releases/download/v2.8.0/DAILY-PLAY-2.8.0.zip)** · [릴리스 첨부 SHA-256 파일](https://github.com/ERAE808/DAILY-PLAY/releases/download/v2.8.0/DAILY-PLAY-2.8.0.zip.sha256)
+**[2.8.1 정식 릴리스](https://github.com/ERAE808/DAILY-PLAY/releases/tag/v2.8.1)** · **[Windows x64 ZIP 다운로드](https://github.com/ERAE808/DAILY-PLAY/releases/download/v2.8.1/DAILY-PLAY-2.8.1.zip)** · [릴리스 첨부 SHA-256 파일](https://github.com/ERAE808/DAILY-PLAY/releases/download/v2.8.1/DAILY-PLAY-2.8.1.zip.sha256)
 
 - [설치 및 사용 안내](USAGE.md)
 - [이전 버전에서 기록 옮기기](USAGE.md#버전별-기록-이관)
